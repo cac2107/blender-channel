@@ -4,7 +4,7 @@ This document will provide usage instructions. This program was made using Pytho
 
 You will need Blender 4.5.3 installed on your system.
 
-This is a Python program using the libraries in the "requirements.txt" file. Use "pip install -r requirements.txt" to install the required packages.
+This is a Python program using the libraries in the "requirements.txt" file. Use `pip install -r requirements.txt` to install the required packages.
 
 It is highly recommended that Blender is added to the PATH variable on Windows for simplicity when running the program from a command prompt.
 - On our machines, the environment variable was set to "C:\Program Files\Blender Foundation\Blender 4.5"
@@ -17,10 +17,10 @@ In order to run the program, it is recommended that you are in the same director
 Open a command prompt and navigate to the directory of the .blend file.
 
 To encode, run this command and follow all instructions:
-- blender --background --python encode.py
+- `blender --background --python encode.py`
 
 To decode, run this command and follow all instructions:
-- blender --background --python decode.py
+- `blender --background --python decode.py`
 
 When selecting an object to embed in, you must pick a mesh (triangle logo).
 
